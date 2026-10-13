@@ -1,4 +1,4 @@
-package Modul3.Soal2;
+package Modul3.Soal;
 
 public class Negara {
     private String nama;

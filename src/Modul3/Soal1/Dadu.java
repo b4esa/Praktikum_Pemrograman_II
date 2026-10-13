@@ -1,4 +1,4 @@
-package soal1;
+package soal;
 import java.util.Random;
 
 public class Dadu {

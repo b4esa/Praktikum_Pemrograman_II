@@ -1,4 +1,4 @@
-package Modul3.Soal;
+package Modul3.Soal3;
 
 public class Mahasiswa {
     private String nama;

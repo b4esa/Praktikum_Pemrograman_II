@@ -1,4 +1,4 @@
-package Modul3.Soal;
+package Modul3.Soal3;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Scanner;

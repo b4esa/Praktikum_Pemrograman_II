@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+
+<TabPane fx:id="tabPaneUtama" tabClosingPolicy="UNAVAILABLE"
+         xmlns="http://javafx.com/javafx"
+         xmlns:fx="http://javafx.com/fxml/1"
+         fx:controller="controller.UtamaController">
+    <tabs>
+        <Tab fx:id="tabPelanggan" text="Data Pelanggan">
+            <content>
+                <fx:include fx:id="halamanPelanggan" source="tab_pelanggan.fxml" />
+            </content>
+        </Tab>
+        <Tab fx:id="tabBuku" text="Data Buku">
+            <content>
+                <fx:include fx:id="halamanBuku" source="tab_buku.fxml" />
+            </content>
+        </Tab>
+        <Tab fx:id="tabPenjualan" text="Data Penjualan">
+            <content>
+                <fx:include fx:id="halamanPenjualan" source="tab_penjualan.fxml" />
+            </content>
+        </Tab>
+    </tabs>
+</TabPane>
